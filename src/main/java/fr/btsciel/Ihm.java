@@ -40,6 +40,10 @@ public class Ihm {
             }
         }
 
-        Creation.creation();
+        try {
+            Creation.creation();
+        } catch (IOException e) {
+            System.err.println(e.getMessage());
+        }
     }
 }
